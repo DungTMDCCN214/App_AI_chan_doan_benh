@@ -141,6 +141,7 @@ def predict_disease(image_path, plant_type):
             "status": "error",
             "message": str(e)
         }
+    
 # if __name__ == "__main__":
 #     # Giả sử bạn có một tấm ảnh test
 #     test_image = "D:/TTCS/Dataset/benh-than-thu-(1).jpg"
